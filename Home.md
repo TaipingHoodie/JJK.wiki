@@ -32,7 +32,7 @@
 <br/>
 
 
-- 【夏硝】与狐谋皮
+- 【夏硝】[与狐谋皮](https://github.com/TaipingHoodie/JJK/wiki/%E3%80%90%E5%A4%8F%E7%A1%9D%E3%80%91%E4%B8%8E%E7%8B%90%E8%B0%8B%E7%9A%AE)
   - 又名《真正的端水大师会在两个同期手中各死一次》
   - [ao3](https://archiveofourown.org/works/51941746) | [lofter](https://shuangdenghao.lofter.com/post/30a4a3e0_2ba98b909)
 <br/>
